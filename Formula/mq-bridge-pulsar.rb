@@ -4,28 +4,28 @@
 class MqBridgePulsar < Formula
   desc "Apache Pulsar endpoint plugin for mq-bridge"
   homepage "https://github.com/marcomq/mq-bridge-pulsar"
-  version "0.1.6"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.1.6/mq-bridge-pulsar-0.1.6-aarch64-apple-darwin.tar.gz"
-      sha256 "d8a764f72b42afba6c508f184af398e1b22e08a62ca9c629066a76bf1a512527"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6e7bce7bf166b5aaad5f948a6d94c4fcb07de591d0c9d8b2830c99201c6aeffe"
     end
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.1.6/mq-bridge-pulsar-0.1.6-x86_64-apple-darwin.tar.gz"
-      sha256 "8d1254e3625b4ac54cb15003f3428170490f088409e063b008d3d2bb358e8b74"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f6167f45fb55bf62fa03d59f56942cb1e9b03a3b32d64a9071bc027e0a9c795f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.1.6/mq-bridge-pulsar-0.1.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cb74e8a92f1275b2d1043b5af15fb62ed02948bded2d69e6dac6924c7d931464"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8efcbcc18dfa12470610dca3692123b4d6c8d8dad59b1c386f724aa6253396d8"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.1.6/mq-bridge-pulsar-0.1.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c645dc0defb01a5a1f3b6a63ce908aa9c13e497da2009adcc43506e084997a14"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4512232247cb09e7b1505c7004df1a9bdcf3ac94f7ed4dfcb210975f9feb8974"
     end
   end
 
