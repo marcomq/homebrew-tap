@@ -4,24 +4,24 @@
 class MqBridgeConnect < Formula
   desc "Unofficial Redpanda Connect compatibility plugin for mq-bridge"
   homepage "https://github.com/marcomq/mq-bridge-connect"
-  version "0.2.2"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.2.2/mq-bridge-connect-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "cd24736186d8a7ed7e1c15e41ac2bf26cd18f7733d9ab5db7a4ae424c3c5aa95"
+      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.3.0/mq-bridge-connect-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6fe362c964fe3c9870041f834c7015f35cea0a5ae845f36e146154d00bb9b7ba"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.2.2/mq-bridge-connect-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0f40f2983f5012a1c864f042d9ec76c5bf5f1e1c8f8bb5c04c2c0928264989d5"
+      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.3.0/mq-bridge-connect-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "19689c40379c631616633c3f1e16a760d5eaafd6a71db3e6fd33e845913bb66b"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.2.2/mq-bridge-connect-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f23fc90130b4c5a017ad5dffae941cdb1a8ef9b3943579dca2e6f8ecb73fef75"
+      url "https://github.com/marcomq/mq-bridge-connect/releases/download/v0.3.0/mq-bridge-connect-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cdac4ebfd6d15e79fe477fd019ef9289d1097bebc4a350491fa30bfbfa5415ea"
     end
   end
 
