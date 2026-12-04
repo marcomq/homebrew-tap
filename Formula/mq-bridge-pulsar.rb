@@ -4,28 +4,28 @@
 class MqBridgePulsar < Formula
   desc "Apache Pulsar endpoint plugin for mq-bridge"
   homepage "https://github.com/marcomq/mq-bridge-pulsar"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6e7bce7bf166b5aaad5f948a6d94c4fcb07de591d0c9d8b2830c99201c6aeffe"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.3.0/mq-bridge-pulsar-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3eb423a7f56973e8c87d3e4080045ef6b3f16e2097a05709e54646e7ffa3ab5b"
     end
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f6167f45fb55bf62fa03d59f56942cb1e9b03a3b32d64a9071bc027e0a9c795f"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.3.0/mq-bridge-pulsar-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "62210f10268b1368e0a28b65a8768a859e583ec1459150f313b42b095cf15855"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8efcbcc18dfa12470610dca3692123b4d6c8d8dad59b1c386f724aa6253396d8"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.3.0/mq-bridge-pulsar-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8d96e61f2c28d2a9e3de431c0c97ff276588aa5be41ba290c263816e372b8a8c"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.2.0/mq-bridge-pulsar-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4512232247cb09e7b1505c7004df1a9bdcf3ac94f7ed4dfcb210975f9feb8974"
+      url "https://github.com/marcomq/mq-bridge-pulsar/releases/download/0.3.0/mq-bridge-pulsar-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0bc4038bc31929e51ada11ec03c455e13b8a51fc6fb79edac90a229a77274b08"
     end
   end
 
