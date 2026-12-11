@@ -4,24 +4,24 @@
 class MqBridgeOnnx < Formula
   desc "Local ONNX inference endpoint plugin for mq-bridge"
   homepage "https://github.com/marcomq/mq-bridge-onnx"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.0/mq-bridge-onnx-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a4a3003b5160772970f1dbdca6d3613d594c8dc0195629f3a4bbbfc2a2bb099f"
+      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.1/mq-bridge-onnx-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "3fab352f61a4ffb358db30c7990481473f3983077f6473eefcb0381529f7ee77"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.0/mq-bridge-onnx-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c941330ddea1a7c595913e98a8c6e7448dae37ed27eb239a4c55732bfc9817d1"
+      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.1/mq-bridge-onnx-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "484ce1f3d45e7b2470e2819c0312cb4cfdeae1acabcb686b60c4b0032f8f4761"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.0/mq-bridge-onnx-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ce565d46fb7e4900c1df3de4b1c9c08173e2a2b55c765749ecb6e5bb7684407a"
+      url "https://github.com/marcomq/mq-bridge-onnx/releases/download/0.3.1/mq-bridge-onnx-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3aa166a91db6202795ad4e7f01d869c5a9a0129346bffbddcb799dfe7e9dcaee"
     end
   end
 
