@@ -4,24 +4,24 @@
 class MqBridgeApp < Formula
   desc "Universal, protocol-agnostic message and data bridge (CLI + MCP server)"
   homepage "https://github.com/marcomq/mq-bridge"
-  version "1.7.1"
+  version "1.8.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v1.7.1/mq-bridge-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "659e61eacab4b97137fc67f8bc00bdc31e6bb45556872098afbf20bcfd72aa06"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v1.8.0/mq-bridge-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "8e85cb204a64224474ba4d585538b5d1875d82c30ff5a0d997e7b3b39476cf48"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v1.7.1/mq-bridge-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "da5607f27ca786d64cf8711976260cedabd58e8f555c2885893d59cd3923c86c"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v1.8.0/mq-bridge-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4a252031c7d533f57cce57202890a87a71617bfa0df4910393bc6f0845a65748"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v1.7.1/mq-bridge-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "31f6fc2fcc7301499c1cfefe210a081cf873f396ffac453f8e5774a8efb4848b"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v1.8.0/mq-bridge-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c3aa4e1518bda110023cdc21b141ffa99e814d0fa63481dfc2759f7891fcb5c1"
     end
   end
 
