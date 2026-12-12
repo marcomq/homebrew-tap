@@ -4,28 +4,28 @@
 class MqBridgeFaucet < Formula
   desc "faucet-stream connectors as an mq-bridge endpoint plugin"
   homepage "https://github.com/marcomq/mq-bridge-faucet"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.0/mq-bridge-faucet-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e1ce0a4414876302c0d0184767d39b7c7995d3a2d2a5fe5cb723ff66474d4113"
+      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.1/mq-bridge-faucet-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "7f51819418a909a210bde60497a91a3938062459e7f9fa32c82d1f15054ce1ce"
     end
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.0/mq-bridge-faucet-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2b8d10d8f39eedc56d7e17de3a32d52c1f3e871fe99baad7a24ede929b6cb111"
+      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.1/mq-bridge-faucet-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "46e3ff68d24c952d2f1ee8b17ba3dd2c3969ffcb5a0798a5944572a7b7ba3c71"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.0/mq-bridge-faucet-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "01a5b7b6c0f37cae7f5cc0552056537a8679518b99a2fd89c32850b4db3d37dd"
+      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.1/mq-bridge-faucet-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c8faaea4c3bc4a5559f6bc1598bf56d8c9df5b7da2093bdec8d235a8b6a1fbb1"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.0/mq-bridge-faucet-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0e774d00048fca707305c95cd4eff1e37ff9cf15a1283e3c8674d0a7190f46b6"
+      url "https://github.com/marcomq/mq-bridge-faucet/releases/download/0.3.1/mq-bridge-faucet-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c4f9db98a8f7e449855dc6bc83b54b3a99a8715d3b8a564afb2de578bf8f7b5f"
     end
   end
 
