@@ -4,24 +4,24 @@
 class MqBridgeFull < Formula
   desc "Every built-in mq-bridge endpoint and middleware as one loadable plugin library"
   homepage "https://github.com/marcomq/mq-bridge"
-  version "2.1.0"
+  version "2.2.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v2.1.0/mq-bridge-full-2.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "945813cce0dd08658125db3eec21195bb13b801434983636f1a3f5e6ce6a21c2"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v2.2.0/mq-bridge-full-2.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f86304863eaf151a5f6080ad3e23a89d179b4c38d9fc2999d782e91d50fba5c3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v2.1.0/mq-bridge-full-2.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "903afce3ef0129a5327a506ac2a37bd6ef51dd50a65ba662ca90bd349efc596d"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v2.2.0/mq-bridge-full-2.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b36a98030df62c6ce23f89b274722ac96bb73d74bc4187f0892ca61ea0b98f16"
     end
     on_arm do
-      url "https://github.com/marcomq/mq-bridge/releases/download/v2.1.0/mq-bridge-full-2.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6b19208ff4cd6fb1b4801db19bce25b72ad477f3b93868194294386afc0b49f2"
+      url "https://github.com/marcomq/mq-bridge/releases/download/v2.2.0/mq-bridge-full-2.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6f918317a54ad40ea0a6d68362ea3d8c6e4562a56d9ef69fd5ced7cc0f4adc34"
     end
   end
 
